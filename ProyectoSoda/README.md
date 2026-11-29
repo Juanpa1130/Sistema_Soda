@@ -35,14 +35,23 @@ La arquitectura se documenta mediante:
 ---
 
 # Estructura
+```text
+/ProyectoSoda
+├── /arquitectura
+│   ├── c4-contexto.md
+│   ├── c4-contenedores.md
+│   ├── c4-componentes.md
+│   └── arquitectura-software.md
+├── /decisiones
+│   ├── ADR-001-arquitectura-web.md
+│   ├── ADR-002-base-datos-relacional.md
+│   └── ADR-003-control-acceso.md
+├── /docs
+│   ├── Diagrama casos de uso.md
+│   ├── Diagrama E-R.md
+│   ├── Diagrama secuencia.md
+│   └── Diagrama de clases.md
+├── /Requerimientos
+│   └── Requerimientos.md
+└── README.md
 
-/arquitectura
-    c4-contexto.md
-    c4-contenedores.md
-    c4-componentes.md
-    arquitectura-software.md
-
-/decisiones
-    ADR-001-arquitectura-web.md
-    ADR-002-base-datos-relacional.md
-    ADR-003-control-acceso.md
